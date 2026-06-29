@@ -3,10 +3,10 @@ import { Menu, X, Phone, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Catalog", href: "#catalog" },
-  { label: "Contacts", href: "#contact" },
+  { label: "Главная", href: "#home" },
+  { label: "О компании", href: "#about" },
+  { label: "Каталог", href: "#catalog" },
+  { label: "Контакты", href: "#contact" },
 ];
 
 export function Header() {
@@ -106,7 +106,7 @@ export function Header() {
               className="px-5 py-2.5 rounded-xl text-sm text-white transition-all duration-200 hover:opacity-90 hover:-translate-y-px active:translate-y-0"
               style={{ background: "#FF6B35", fontFamily: "Manrope, sans-serif", fontWeight: 700 }}
             >
-              Contact Us
+              Связаться с нами
             </a>
           </div>
 
@@ -114,7 +114,7 @@ export function Header() {
           <button
             className="md:hidden p-2 rounded-lg text-[#1A2B4C] hover:bg-[#1A2B4C]/5 transition-colors"
             onClick={() => setMobileOpen((v) => !v)}
-            aria-label="Toggle menu"
+            aria-label="Открыть меню"
           >
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>

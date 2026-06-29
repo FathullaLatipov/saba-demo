@@ -15,123 +15,123 @@ interface Product {
 const products: Product[] = [
   {
     id: 1,
-    title: "Saba Product Line",
+    title: "Линейка продукции Saba",
     description:
-      "Complete range of masterbatch super-concentrates for all major polymer processing applications.",
+      "Полный ассортимент суперконцентратов-мастербатчей для всех основных областей переработки полимеров.",
     color: "#1A2B4C",
-    tag: "Full Range",
+    tag: "Весь ассортимент",
     photo: "https://images.unsplash.com/photo-1722293865547-83b349c7d094?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Colorful polymer masterbatch granules",
+    photoAlt: "Цветные гранулы полимерного мастербатча",
   },
   {
     id: 2,
-    title: "Chalk-Filled Additive",
+    title: "Меловая добавка-наполнитель",
     description:
-      "CaCO₃-based white filler concentrate for cost reduction and improved mechanical properties.",
+      "Концентрат белого наполнителя на основе CaCO₃ для снижения себестоимости и улучшения механических свойств.",
     color: "#64748B",
-    tag: "Filler",
+    tag: "Наполнитель",
     photo: "https://images.unsplash.com/photo-1693996045463-6ea86d10a2e7?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "White calcium carbonate powder",
+    photoAlt: "Белый порошок карбоната кальция",
   },
   {
     id: 3,
-    title: "Cable Insulation Concentrates",
+    title: "Концентраты для изоляции кабеля",
     description:
-      "Tested and approved at UzbekKabel. Engineered for reliable coloring in electrical cable applications.",
+      "Протестированы и одобрены в UzbekKabel. Разработаны для надёжного окрашивания в производстве электрических кабелей.",
     color: "#D97706",
-    tag: "Certified",
+    tag: "Сертифицировано",
     photo: "https://images.unsplash.com/photo-1761507320645-b11a00bfcc34?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Colorful bundle of electrical wires and cables",
+    photoAlt: "Цветной пучок электрических проводов и кабелей",
   },
   {
     id: 4,
-    title: "Chalk & Talc-Filled Concentrates",
+    title: "Концентраты с мелом и тальком",
     description:
-      "Combined mineral filler concentrates for enhanced stiffness, surface finish, and dimensional stability.",
+      "Комбинированные минеральные концентраты-наполнители для повышения жёсткости, качества поверхности и стабильности размеров.",
     color: "#6B7280",
-    tag: "Mineral",
+    tag: "Минеральные",
     photo: "https://images.unsplash.com/photo-1737098140591-f0988ae7e15a?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Fine white mineral powder",
+    photoAlt: "Тонкий белый минеральный порошок",
   },
   {
     id: 5,
-    title: "Combined Slip & Anti-Block",
+    title: "Скользящая и антиблокирующая добавка",
     description:
-      "Dual-function additive concentrate reducing film friction while preventing layer adhesion in packaging.",
+      "Концентрат двойного действия: снижает трение плёнки и предотвращает слипание слоёв в упаковке.",
     color: "#0D9488",
-    tag: "Dual-Function",
+    tag: "Двойное действие",
     photo: "https://images.unsplash.com/photo-1606037150583-fb842a55bae7?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Polyethylene plastic film packaging",
+    photoAlt: "Упаковка из полиэтиленовой плёнки",
   },
   {
     id: 6,
-    title: "Anti-Block Additive Concentrate",
+    title: "Антиблокирующий концентрат",
     description:
-      "Prevents polyolefin film layers from sticking together during winding, storage, and converting.",
+      "Предотвращает слипание слоёв полиолефиновой плёнки при намотке, хранении и переработке.",
     color: "#7C3AED",
-    tag: "Film",
+    tag: "Плёнка",
     photo: "https://images.unsplash.com/photo-1722293865590-fe6ba983f1fe?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Polymer granule concentrate beads",
+    photoAlt: "Гранулы полимерного концентрата",
   },
   {
     id: 7,
-    title: "Slip Additive Concentrate",
+    title: "Скользящий концентрат",
     description:
-      "Reduces coefficient of friction in LDPE, LLDPE, and BOPP films for improved machine runnability.",
+      "Снижает коэффициент трения в плёнках LDPE, LLDPE и BOPP для лучшей работы оборудования.",
     color: "#0891B2",
-    tag: "Film",
+    tag: "Плёнка",
     photo: "https://images.unsplash.com/photo-1722293865504-40756ae19edd?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Masterbatch pellets concentrate beads",
+    photoAlt: "Гранулы мастербатча",
   },
   {
     id: 8,
-    title: "Heat Stabilizer Concentrate",
+    title: "Термостабилизирующий концентрат",
     description:
-      "Thermal protection additive for PVC and polyolefin processing — guards against degradation at elevated temperatures.",
+      "Добавка термозащиты для переработки ПВХ и полиолефинов — защищает от деструкции при повышенных температурах.",
     color: "#DC2626",
-    tag: "Thermal",
+    tag: "Термозащита",
     photo: "https://images.unsplash.com/photo-1510772314292-9c0ad420734a?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Flame representing thermal heat stabilization",
+    photoAlt: "Пламя как символ термостабилизации",
   },
   {
     id: 9,
-    title: "Light Stabilizer Concentrates",
+    title: "Светостабилизирующие концентраты",
     description:
-      "HALS-based UV protection masterbatch for outdoor applications and long-term weathering resistance.",
+      "Мастербатч УФ-защиты на основе HALS для наружного применения и долговременной стойкости к атмосферным воздействиям.",
     color: "#CA8A04",
-    tag: "UV Protection",
+    tag: "УФ-защита",
     photo: "https://images.unsplash.com/photo-1779630220926-4aca9a677806?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Outdoor wooden structure against blue sky — UV stabilizer application",
+    photoAlt: "Наружная деревянная конструкция на фоне голубого неба — применение УФ-стабилизатора",
   },
   {
     id: 10,
-    title: "Color Concentrates",
+    title: "Цветные концентраты",
     description:
-      "Custom-matched color masterbatches in any RAL or Pantone shade for injection molding, film, and extrusion.",
+      "Мастербатчи под индивидуальный подбор цвета в любом оттенке RAL или Pantone для литья, плёнки и экструзии.",
     color: "#BE185D",
-    tag: "Custom Color",
+    tag: "Подбор цвета",
     photo: "https://images.unsplash.com/photo-1558470598-a5dda9640f68?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Vibrant colorful pigment smoke powder",
+    photoAlt: "Яркий цветной пигментный порошок",
   },
   {
     id: 11,
-    title: "Black Concentrates",
+    title: "Чёрные концентраты",
     description:
-      "High-loading carbon black masterbatch for UV protection, deep color depth, and electrical performance.",
+      "Мастербатч с высоким содержанием технического углерода для УФ-защиты, глубокого цвета и электрических свойств.",
     color: "#111827",
-    tag: "Carbon Black",
+    tag: "Техуглерод",
     photo: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Deep black carbon material texture",
+    photoAlt: "Текстура глубокого чёрного углеродного материала",
   },
   {
     id: 12,
-    title: "White Concentrates",
+    title: "Белые концентраты",
     description:
-      "High-opacity TiO₂ masterbatch for maximum whiteness and brightness in film, injection, and fiber.",
+      "Высокоукрывистый мастербатч на основе TiO₂ для максимальной белизны и яркости в плёнке, литье и волокне.",
     color: "#374151",
     tag: "TiO₂",
     photo: "https://images.unsplash.com/photo-1533134486753-c833f0ed4866?w=600&h=360&fit=crop&auto=format",
-    photoAlt: "Pure white mineral powder texture",
+    photoAlt: "Текстура чисто-белого минерального порошка",
   },
 ];
 
@@ -226,7 +226,7 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
             color: product.color,
           }}
         >
-          Learn more
+          Подробнее
           <ArrowRight
             size={13}
             style={{
@@ -264,7 +264,7 @@ export function ProductsSection() {
               textTransform: "uppercase",
             }}
           >
-            Product Catalog
+            Каталог продукции
           </div>
           <h2
             className="mb-4"
@@ -277,7 +277,7 @@ export function ProductsSection() {
               letterSpacing: "-0.02em",
             }}
           >
-            Our Masterbatch Solutions
+            Наши решения на мастербатчах
           </h2>
           <p
             className="max-w-[520px] mx-auto"
@@ -288,8 +288,8 @@ export function ProductsSection() {
               lineHeight: 1.6,
             }}
           >
-            Twelve specialized product families covering the full spectrum of
-            polymer coloring and functional modification.
+            Двенадцать специализированных продуктовых линеек, охватывающих весь
+            спектр окрашивания и функциональной модификации полимеров.
           </p>
         </motion.div>
 
@@ -312,7 +312,7 @@ export function ProductsSection() {
             className="mb-6"
             style={{ fontFamily: "Inter, sans-serif", fontSize: "15px", color: "#6B7280" }}
           >
-            Need a custom formulation or technical specification?
+            Нужна индивидуальная рецептура или технические характеристики?
           </p>
           <a
             href="#contact"
@@ -324,7 +324,7 @@ export function ProductsSection() {
               fontSize: "15px",
             }}
           >
-            Request a Technical Consultation
+            Запросить техническую консультацию
             <ArrowRight
               size={16}
               className="transition-transform duration-200 group-hover:translate-x-1"

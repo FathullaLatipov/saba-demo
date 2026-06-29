@@ -4,33 +4,33 @@ import { Cpu, BadgeDollarSign, Globe2, ShieldCheck } from "lucide-react";
 const advantages = [
   {
     icon: Cpu,
-    title: "Modern Production Equipment",
+    title: "Современное производственное оборудование",
     description:
-      "Automated manufacturing lines sourced from Turkey and leading European suppliers ensure consistent batch quality and precise formulation control.",
+      "Автоматизированные производственные линии из Турции и от ведущих европейских поставщиков обеспечивают стабильное качество партий и точный контроль рецептуры.",
     color: "#1A2B4C",
     bg: "#EFF4FF",
   },
   {
     icon: BadgeDollarSign,
-    title: "Flexible Pricing Policy",
+    title: "Гибкая ценовая политика",
     description:
-      "We maintain the optimal balance between price and quality — giving small and large processors alike access to premium-grade masterbatch at competitive cost.",
+      "Мы сохраняем оптимальный баланс между ценой и качеством, открывая доступ к мастербатчам премиум-класса по конкурентной цене как малым, так и крупным переработчикам.",
     color: "#FF6B35",
     bg: "#FFF4EF",
   },
   {
     icon: Globe2,
-    title: "Regional Distribution Network",
+    title: "Региональная сеть дистрибуции",
     description:
-      "Established supply chain across Uzbekistan and Central Asia ensures timely delivery to customers throughout the region.",
+      "Налаженная цепочка поставок по Узбекистану и Центральной Азии обеспечивает своевременную доставку клиентам по всему региону.",
     color: "#0D9488",
     bg: "#F0FDFA",
   },
   {
     icon: ShieldCheck,
-    title: "Independently Tested & Certified",
+    title: "Независимое тестирование и сертификация",
     description:
-      "Our cable insulation color concentrates have been tested and approved at UzbekKabel, one of the region's most demanding production environments.",
+      "Наши цветные концентраты для изоляции кабеля протестированы и одобрены в UzbekKabel — одном из самых требовательных производств региона.",
     color: "#7C3AED",
     bg: "#F5F3FF",
   },
@@ -61,7 +61,7 @@ export function WhySection() {
                 textTransform: "uppercase",
               }}
             >
-              Why Tayfun Plastik
+              Почему Tayfun Plastik
             </div>
             <h2
               className="mb-4"
@@ -74,7 +74,7 @@ export function WhySection() {
                 letterSpacing: "-0.02em",
               }}
             >
-              Built for Industrial Scale
+              Создано для промышленных масштабов
             </h2>
             <p
               style={{
@@ -84,8 +84,8 @@ export function WhySection() {
                 lineHeight: 1.65,
               }}
             >
-              From small converters to large-scale manufacturers — we
-              deliver the same precision, consistency, and service.
+              От небольших переработчиков до крупных производителей — мы
+              обеспечиваем одинаковую точность, стабильность и сервис.
             </p>
           </motion.div>
 

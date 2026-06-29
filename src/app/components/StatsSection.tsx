@@ -3,23 +3,23 @@ import { motion } from "motion/react";
 const stats = [
   {
     value: "2004",
-    label: "Founded",
-    description: "Two decades of continuous production experience",
+    label: "Год основания",
+    description: "Два десятилетия непрерывного производственного опыта",
   },
   {
-    value: "Turkey & EU",
-    label: "Equipment Origin",
-    description: "Automated production lines from European suppliers",
+    value: "Турция и ЕС",
+    label: "Происхождение оборудования",
+    description: "Автоматизированные производственные линии от европейских поставщиков",
   },
   {
     value: "12+",
-    label: "Product Categories",
-    description: "Full-spectrum masterbatch and additive portfolio",
+    label: "Категорий продукции",
+    description: "Полный спектр мастербатчей и добавок",
   },
   {
-    value: "Flexible",
-    label: "Pricing Policy",
-    description: "Optimal balance of price, quality, and reliability",
+    value: "Гибкая",
+    label: "Ценовая политика",
+    description: "Оптимальный баланс цены, качества и надёжности",
   },
 ];
 

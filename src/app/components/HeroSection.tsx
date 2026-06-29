@@ -2,14 +2,14 @@ import { motion } from "motion/react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
 const tags = [
-  "Light Stabilizers",
-  "Antioxidants",
-  "Flame Retardants",
-  "Antistatics",
-  "Anti-Block Agents",
-  "Slip Agents",
-  "Nucleating Agents",
-  "Heat Stabilizers",
+  "Светостабилизаторы",
+  "Антиоксиданты",
+  "Антипирены",
+  "Антистатики",
+  "Антиблокирующие добавки",
+  "Скользящие добавки",
+  "Зародышеобразователи",
+  "Термостабилизаторы",
 ];
 
 const fadeUp = {
@@ -68,7 +68,7 @@ export function HeroSection() {
               }}
             >
               <span className="w-2 h-2 rounded-full bg-[#FF6B35] animate-pulse" />
-              Polymer Masterbatch Solutions
+              Решения на основе полимерных мастербатчей
             </motion.div>
 
             <motion.h1
@@ -86,7 +86,7 @@ export function HeroSection() {
                 color: "#1A2B4C",
               }}
             >
-              Super-Concentrates for{" "}
+              Суперконцентраты для{" "}
               <span
                 style={{
                   background: "linear-gradient(135deg, #FF6B35, #FF9A1F)",
@@ -95,7 +95,7 @@ export function HeroSection() {
                   backgroundClip: "text",
                 }}
               >
-                Polymer Industry
+                полимерной промышленности
               </span>
             </motion.h1>
 
@@ -112,9 +112,9 @@ export function HeroSection() {
                 fontFamily: "Inter, sans-serif",
               }}
             >
-              Manufacturing colorants and functional additives since 2004.
-              Trusted by leading plastic producers across Uzbekistan and
-              Central Asia.
+              Производим красители и функциональные добавки с 2004 года.
+              Нам доверяют ведущие производители пластмасс в Узбекистане и
+              Центральной Азии.
             </motion.p>
 
             {/* Tags */}
@@ -162,7 +162,7 @@ export function HeroSection() {
                   boxShadow: "0 4px 24px rgba(255,107,53,0.3)",
                 }}
               >
-                View Catalog
+                Смотреть каталог
                 <ArrowRight
                   size={16}
                   className="transition-transform duration-200 group-hover:translate-x-1"
@@ -179,7 +179,7 @@ export function HeroSection() {
                   fontSize: "15px",
                 }}
               >
-                Contact Us
+                Связаться с нами
               </a>
             </motion.div>
           </div>
@@ -209,7 +209,7 @@ export function HeroSection() {
             >
               <img
                 src="https://images.unsplash.com/photo-1722293865547-83b349c7d094?w=840&h=840&fit=crop&auto=format"
-                alt="Colorful polymer masterbatch granules"
+                alt="Цветные гранулы полимерного мастербатча"
                 className="w-full h-full object-cover"
               />
               {/* Overlay for mood */}
@@ -240,7 +240,7 @@ export function HeroSection() {
                 20+
               </div>
               <div style={{ color: "rgba(255,255,255,0.7)", fontSize: "12px", fontFamily: "Inter, sans-serif", lineHeight: 1.3 }}>
-                Years in<br />the Market
+                лет на<br />рынке
               </div>
             </motion.div>
 
@@ -264,10 +264,10 @@ export function HeroSection() {
                   color: "#1A2B4C",
                 }}
               >
-                ✓ UzbekKabel Certified
+                ✓ Сертифицировано UzbekKabel
               </div>
               <div style={{ fontSize: "11px", color: "#6B7280", fontFamily: "Inter, sans-serif" }}>
-                Tested & Approved
+                Протестировано и одобрено
               </div>
             </motion.div>
           </motion.div>
@@ -282,7 +282,7 @@ export function HeroSection() {
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-[#9CA3AF]"
       >
         <span style={{ fontSize: "11px", fontFamily: "Inter, sans-serif", letterSpacing: "0.08em" }}>
-          SCROLL
+          ВНИЗ
         </span>
         <ChevronDown size={16} className="animate-bounce" />
       </motion.div>

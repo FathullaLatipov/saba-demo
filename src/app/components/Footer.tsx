@@ -1,19 +1,19 @@
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Catalog", href: "#catalog" },
-  { label: "Contacts", href: "#contact" },
+  { label: "Главная", href: "#home" },
+  { label: "О компании", href: "#about" },
+  { label: "Каталог", href: "#catalog" },
+  { label: "Контакты", href: "#contact" },
 ];
 
 const catalogLinks = [
-  "Chalk-Filled Additive",
-  "Cable Insulation Concentrates",
-  "Color Concentrates",
-  "Black Concentrates",
-  "White Concentrates",
-  "Heat Stabilizer",
-  "Light Stabilizer",
-  "Slip Additive",
+  "Меловая добавка-наполнитель",
+  "Концентраты для изоляции кабеля",
+  "Цветные концентраты",
+  "Чёрные концентраты",
+  "Белые концентраты",
+  "Термостабилизатор",
+  "Светостабилизатор",
+  "Скользящая добавка",
 ];
 
 export function Footer() {
@@ -63,8 +63,8 @@ export function Footer() {
                 maxWidth: "260px",
               }}
             >
-              Manufacturing polymer masterbatch super-concentrates and functional
-              additives for the plastic processing industry since 2004.
+              Производим полимерные суперконцентраты-мастербатчи и функциональные
+              добавки для индустрии переработки пластмасс с 2004 года.
             </p>
           </div>
 
@@ -81,7 +81,7 @@ export function Footer() {
                 textTransform: "uppercase",
               }}
             >
-              Navigation
+              Навигация
             </div>
             <ul className="flex flex-col gap-3">
               {navLinks.map((link) => (
@@ -121,7 +121,7 @@ export function Footer() {
                 textTransform: "uppercase",
               }}
             >
-              Catalog
+              Каталог
             </div>
             <ul className="grid grid-cols-1 gap-3">
               {catalogLinks.map((item) => (
@@ -161,7 +161,7 @@ export function Footer() {
                 textTransform: "uppercase",
               }}
             >
-              Contacts
+              Контакты
             </div>
             <div className="flex flex-col gap-3">
               <div
@@ -172,8 +172,8 @@ export function Footer() {
                   lineHeight: 1.6,
                 }}
               >
-                Tashkent, Yakkasaray district<br />
-                Bobur St., 73a
+                г. Ташкент, Яккасарайский район<br />
+                ул. Бабура, 73а
               </div>
               {["+998 71 283 56 99", "+998 71 283 57 99", "+998 98 310 16 15"].map((phone) => (
                 <a
@@ -212,7 +212,7 @@ export function Footer() {
               color: "rgba(255,255,255,0.3)",
             }}
           >
-            © {new Date().getFullYear()} Tayfun Plastik LLC. All rights reserved.
+            © {new Date().getFullYear()} ООО «Tayfun Plastik». Все права защищены.
           </div>
           <div
             style={{
@@ -221,7 +221,7 @@ export function Footer() {
               color: "rgba(255,255,255,0.3)",
             }}
           >
-            Republic of Uzbekistan
+            Республика Узбекистан
           </div>
         </div>
       </div>

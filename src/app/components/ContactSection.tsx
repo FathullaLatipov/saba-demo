@@ -3,9 +3,9 @@ import { motion } from "motion/react";
 import { MapPin, Phone, ArrowRight, CheckCircle2 } from "lucide-react";
 
 const phones = [
-  { label: "Main", number: "+998 71 283 56 99" },
+  { label: "Основной", number: "+998 71 283 56 99" },
   { label: "", number: "+998 71 283 57 99" },
-  { label: "Mobile", number: "+998 98 310 16 15" },
+  { label: "Мобильный", number: "+998 98 310 16 15" },
   { label: "", number: "+998 71 281 59 89" },
   { label: "", number: "+998 71 215 68 06" },
   { label: "", number: "+998 98 369 09 90" },
@@ -58,7 +58,7 @@ export function ContactSection() {
               textTransform: "uppercase",
             }}
           >
-            Get in Touch
+            Связаться с нами
           </div>
           <h2
             style={{
@@ -70,7 +70,7 @@ export function ContactSection() {
               letterSpacing: "-0.02em",
             }}
           >
-            Let's Talk Masterbatch
+            Обсудим ваш мастербатч
           </h2>
         </motion.div>
 
@@ -92,10 +92,10 @@ export function ContactSection() {
                   className="mb-2"
                   style={{ fontFamily: "Manrope, sans-serif", fontWeight: 800, fontSize: "24px", color: "#1A2B4C" }}
                 >
-                  Message Sent!
+                  Сообщение отправлено!
                 </h3>
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: "15px", color: "#6B7280" }}>
-                  We'll get back to you within one business day.
+                  Мы свяжемся с вами в течение одного рабочего дня.
                 </p>
               </div>
             ) : (
@@ -115,11 +115,11 @@ export function ContactSection() {
                         color: "#374151",
                       }}
                     >
-                      Your Name
+                      Ваше имя
                     </label>
                     <input
                       type="text"
-                      placeholder="e.g. Akbar Yusupov"
+                      placeholder="например, Акбар Юсупов"
                       required
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -138,7 +138,7 @@ export function ContactSection() {
                         color: "#374151",
                       }}
                     >
-                      Email Address
+                      Электронная почта
                     </label>
                     <input
                       type="email"
@@ -163,11 +163,11 @@ export function ContactSection() {
                       color: "#374151",
                     }}
                   >
-                    Subject
+                    Тема
                   </label>
                   <input
                     type="text"
-                    placeholder="e.g. Color Concentrate Inquiry"
+                    placeholder="например, Запрос по цветному концентрату"
                     required
                     value={form.subject}
                     onChange={(e) => setForm({ ...form, subject: e.target.value })}
@@ -187,10 +187,10 @@ export function ContactSection() {
                       color: "#374151",
                     }}
                   >
-                    Message
+                    Сообщение
                   </label>
                   <textarea
-                    placeholder="Describe your requirements, product interest, or ask a technical question..."
+                    placeholder="Опишите ваши требования, интересующую продукцию или задайте технический вопрос..."
                     required
                     rows={5}
                     value={form.message}
@@ -212,7 +212,7 @@ export function ContactSection() {
                     boxShadow: "0 4px 20px rgba(255,107,53,0.25)",
                   }}
                 >
-                  Send Message
+                  Отправить сообщение
                   <ArrowRight
                     size={16}
                     className="transition-transform duration-200 group-hover:translate-x-1"
@@ -244,7 +244,7 @@ export function ContactSection() {
                       marginBottom: "4px",
                     }}
                   >
-                    Office Address
+                    Адрес офиса
                   </div>
                   <div
                     style={{
@@ -254,8 +254,8 @@ export function ContactSection() {
                       lineHeight: 1.6,
                     }}
                   >
-                    Republic of Uzbekistan, Tashkent<br />
-                    Yakkasaray district, Bobur St., 73a
+                    Республика Узбекистан, г. Ташкент<br />
+                    Яккасарайский район, ул. Бабура, 73а
                   </div>
                 </div>
               </div>
@@ -273,7 +273,7 @@ export function ContactSection() {
                     color: "#1A2B4C",
                   }}
                 >
-                  Phone Numbers
+                  Телефоны
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-2 pl-7">
@@ -340,7 +340,7 @@ export function ContactSection() {
                       color: "#1A2B4C",
                     }}
                   >
-                    Tashkent, Yakkasaray
+                    Ташкент, Яккасарай
                   </div>
                   <div
                     style={{
@@ -349,7 +349,7 @@ export function ContactSection() {
                       color: "#6B7280",
                     }}
                   >
-                    Bobur St., 73a
+                    ул. Бабура, 73а
                   </div>
                 </div>
                 <a
@@ -364,7 +364,7 @@ export function ContactSection() {
                     fontSize: "12px",
                   }}
                 >
-                  Open in Google Maps →
+                  Открыть в Google Maps →
                 </a>
               </div>
             </div>

@@ -2,10 +2,10 @@ import { motion } from "motion/react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 const highlights = [
-  "Develops products based on international polymer market trends",
-  "Major manufacturing company in Uzbekistan's polymer industry",
-  "Production equipment from Turkey and European suppliers",
-  "Cable concentrates tested and certified at UzbekKabel",
+  "Разрабатывает продукцию с учётом мировых тенденций полимерного рынка",
+  "Крупное производственное предприятие полимерной отрасли Узбекистана",
+  "Производственное оборудование из Турции и от европейских поставщиков",
+  "Кабельные концентраты протестированы и сертифицированы в UzbekKabel",
 ];
 
 export function AboutSection() {
@@ -29,7 +29,7 @@ export function AboutSection() {
             >
               <img
                 src="https://images.unsplash.com/photo-1717386255773-1e3037c81788?w=1200&h=800&fit=crop&auto=format"
-                alt="Tayfun Plastik manufacturing facility"
+                alt="Производственный комплекс Tayfun Plastik"
                 className="w-full h-[460px] object-cover"
               />
             </div>
@@ -65,7 +65,7 @@ export function AboutSection() {
                   marginTop: "4px",
                 }}
               >
-                Brand Since 2004
+                Бренд с 2004 года
               </div>
             </motion.div>
           </motion.div>
@@ -90,7 +90,7 @@ export function AboutSection() {
                   textTransform: "uppercase",
                 }}
               >
-                About the Company
+                О компании
               </div>
 
               <h2
@@ -104,7 +104,7 @@ export function AboutSection() {
                   color: "#1A2B4C",
                 }}
               >
-                A Major Manufacturing Force in Uzbekistan
+                Крупный производитель в Узбекистане
               </h2>
 
               <p
@@ -116,11 +116,12 @@ export function AboutSection() {
                   color: "#4B5563",
                 }}
               >
-                Tayfun Plastik LLC has been producing polymer super-concentrated
-                colorants and additives under the Saba brand since 2004. The
-                company develops its products based on current trends of the
-                international polymer materials market, combining advanced
-                European production equipment with deep local expertise.
+                ООО «Tayfun Plastik» с 2004 года производит полимерные
+                суперконцентраты красителей и добавки под брендом Saba.
+                Компания разрабатывает продукцию с учётом актуальных тенденций
+                международного рынка полимерных материалов, сочетая передовое
+                европейское производственное оборудование с глубокой локальной
+                экспертизой.
               </p>
 
               <p
@@ -132,11 +133,11 @@ export function AboutSection() {
                   color: "#4B5563",
                 }}
               >
-                Supplying industrial plastic manufacturers across Uzbekistan and
-                the broader Central Asian region, Saba masterbatches are
-                recognized for consistent quality and competitive pricing — giving
-                processors the confidence to run efficient, high-output
-                production.
+                Поставляя продукцию промышленным производителям пластмасс по
+                всему Узбекистану и в регионе Центральной Азии, мастербатчи Saba
+                ценятся за стабильное качество и конкурентоспособные цены — давая
+                переработчикам уверенность в эффективном и высокопроизводительном
+                производстве.
               </p>
 
               <ul className="flex flex-col gap-3 mb-8">
@@ -169,7 +170,7 @@ export function AboutSection() {
                   color: "#FF6B35",
                 }}
               >
-                Explore our product catalog
+                Перейти в каталог продукции
                 <ArrowRight
                   size={16}
                   className="transition-transform duration-200 group-hover:translate-x-1"
